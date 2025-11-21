@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <!-- Áp dụng layout web.jsp cho toàn bộ site -->
+    <mapping path="/*" decorator="/WEB-INF/decorators/web.jsp" />
+
+    <!-- Áp dụng layout admin.jsp cho khu vực Admin -->
+    <mapping path="/admin/*" decorator="/WEB-INF/decorators/admin.jsp" />
+
+    <!-- Loại trang API và uploads ra khỏi SiteMesh -->
+    <mapping path="/api/*" exclude="true"/>
+    <mapping path="/uploads/*" exclude="true"/>
+</sitemesh>
